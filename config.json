@@ -1,0 +1,7 @@
+{
+    "background_color": "#ffffff",
+    "color": "#000000",
+    "error_correction": "M",
+    "box_size": 10,
+    "border": 4
+}
